@@ -44,6 +44,14 @@ This repository documents my home lab setup, including network infrastructure, s
 | SIEM01 | Ubuntu Server 22.04 | SIEM / Log Collection (Splunk or Security Onion) | Planned |
 | VULN01 | Various | Vulnerable Targets (Metasploitable / DVWA) | Planned |
 
+> "Planned" means the build has not been performed yet. Setup guides below are ready to execute — statuses will move to "Complete" as each VM is actually deployed and verified, with evidence captured under `evidence/`.
+
+## Setup Guides Available
+
+- [pfSense Firewall Setup Guide](docs/setup-guides/pfSense-Firewall-Setup-Guide.md)
+- [Kali Linux SecOps Setup Guide](docs/setup-guides/Kali-Linux-SecOps-Setup-Guide.md)
+- [Windows Server 2022 STIG Hardening Checklist](docs/hardening/Windows-Server-2022-STIG-Hardening-Checklist.md)
+
 ## Repository Structure
 
 ```
