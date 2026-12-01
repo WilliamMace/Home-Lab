@@ -1,5 +1,7 @@
 # Home-Lab
 
+> This repository is documentation-first and not yet built. The architecture and VM table below are a planned design. Setup guides and a hardening checklist are included; the lab itself has not been deployed.
+
 A cybersecurity home lab environment for building and managing networks, endpoints, servers, and security infrastructure. Designed for hands-on practice across the full spectrum of cybersecurity operations.
 
 ## Overview
@@ -44,7 +46,7 @@ This repository documents my home lab setup, including network infrastructure, s
 | SIEM01 | Ubuntu Server 22.04 | SIEM / Log Collection (Splunk or Security Onion) | Planned |
 | VULN01 | Various | Vulnerable Targets (Metasploitable / DVWA) | Planned |
 
-> "Planned" means the build has not been performed yet. Setup guides below are ready to execute — statuses will move to "Complete" as each VM is actually deployed and verified, with evidence captured under `evidence/`.
+> "Planned" means the build has not been performed yet. Setup guides below are ready to execute — statuses will move to "Complete" as each VM is actually deployed and verified.
 
 ## Setup Guides Available
 
@@ -57,36 +59,8 @@ This repository documents my home lab setup, including network infrastructure, s
 ```
 Home-Lab/
 |-- docs/
-|   |-- architecture/       # Network diagrams and topology
 |   |-- setup-guides/       # Step-by-step VM and network setup guides
 |   |-- hardening/          # OS and service hardening checklists
-|   |-- procedures/         # SOPs for lab operations
-|
-|-- configs/
-|   |-- network/
-|   |   |-- pfsense/        # Firewall rules, NAT, VPN configs
-|   |   |-- vlans/          # VLAN segmentation configs
-|   |   |-- dns-dhcp/       # DNS and DHCP server configs
-|   |
-|   |-- servers/
-|   |   |-- active-directory/  # GPO exports, OU structure, AD configs
-|   |   |-- file-server/       # SMB shares, permissions
-|   |   |-- siem/              # Splunk/Security Onion configs
-|   |
-|   |-- endpoints/
-|   |   |-- windows/        # Endpoint policies, registry tweaks
-|   |   |-- linux/          # Client configs and hardening
-|
-|-- scripts/
-|   |-- provisioning/       # VM setup and deployment automation
-|   |-- network/            # Network configuration scripts
-|   |-- hardening/          # Automated hardening scripts
-|   |-- monitoring/         # Log collection and alerting scripts
-|
-|-- evidence/
-|   |-- screenshots/        # Lab setup documentation
-|   |-- reports/            # Assessment and scan reports
-|
 |-- LICENSE
 |-- README.md
 ```
